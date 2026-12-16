@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T07:43:33.401588+06:00",
-  "last_updated_unix": 1797385413,
+  "last_updated": "2026-12-16T18:58:36.738011+06:00",
+  "last_updated_unix": 1797425916,
   "source": "https://live.sportzfy.life",
   "stats": {
     "total_events": 0,
@@ -11,6 +11,6 @@
     "verified_failed": 0
   },
   "verification_rate": "0%",
-  "run_duration_seconds": 2.8,
+  "run_duration_seconds": 2.5,
   "github_raw_base": "https://raw.githubusercontent.com/khadembd/sportzfy-playlist/main/output/"
 }
